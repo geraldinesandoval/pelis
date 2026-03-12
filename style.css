@@ -1,0 +1,31 @@
+body { 
+    background-color: #121212; 
+    color: white; 
+    padding-top: 20px;
+}
+
+.navbar { 
+    background-color: black !important; 
+    box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+    border-bottom: 2px solid #e50914;
+}
+
+.navbar-brand {
+    letter-spacing: 1px;
+}
+
+.card { 
+    background-color: #1e1e1e; 
+    border: none; 
+    transition: 0.3s; 
+    cursor: pointer;
+}
+
+.card:hover { 
+    transform: translateY(-10px); 
+    border: 1px solid #e50914; 
+}
+
+.card-title {
+    color: white;
+}

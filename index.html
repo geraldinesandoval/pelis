@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Stream</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css"> </head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand text-danger fw-bold fs-3" href="#" onclick="location.reload()">MOVIE STREAM</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menuPrincipal">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link" href="#" onclick="location.reload()">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#" onclick="cargarEstrenos()">Estrenos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#" onclick="mostrarFavoritos()">Favoritos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#seccionContacto">Contacto</a></li>
+                </ul>
+                <div class="d-flex ms-lg-3">
+                    <input class="form-control bg-dark text-white border-secondary" type="search" id="inputBuscador" placeholder="Busca una película..." style="min-width: 250px;">
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container mt-5">
+        <h2 id="tituloSeccion" class="mb-4 text-white">Tendencias de hoy</h2>
+        <div class="row g-4" id="contenedorPeliculas"></div>
+    </div>
+
+    <div class="modal fade" id="modalDetalle" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-lg border-0">
+            <div class="modal-content bg-dark text-white">
+                <div class="modal-header border-0">
+                    <h5 class="modal-title" id="mTitulo"></h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body pt-0">
+                    <div class="row">
+                        <div class="col-md-5">
+                            <img src="" id="mImagen" class="img-fluid rounded">
+                        </div>
+                        <div class="col-md-7">
+                            <p id="mSinopsis" class="text-secondary"></p>
+                            <p><strong>Puntuación:</strong> <span id="mVotos" class="text-warning"></span></p>
+                            <button class="btn btn-danger w-100 mt-3">Rentar Película</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <section id="seccionContacto" class="container mt-5 py-5">
+        <div class="row justify-content-center">
+            <div class="col-md-8 bg-dark p-4 rounded shadow border border-secondary">
+                <h3 class="text-danger mb-4 text-center">Contáctanos</h3>
+                <form id="formContacto">
+                    <div class="mb-3">
+                        <label class="form-label text-white">Nombre Completo</label>
+                        <input type="text" id="nombre" class="form-control bg-secondary text-white border-0" required>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label text-white">Correo Electrónico</label>
+                        <input type="email" class="form-control bg-secondary text-white border-0" required>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label text-white">Mensaje</label>
+                        <textarea class="form-control bg-secondary text-white border-0" rows="3"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-danger w-100">Enviar Mensaje</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="text-center py-4 mt-5 border-top border-secondary text-secondary">
+        <p>© 2026 Movie Stream.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
